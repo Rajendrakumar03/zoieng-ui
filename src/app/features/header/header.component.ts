@@ -192,6 +192,7 @@ export class HeaderComponent implements OnInit, OnDestroy {
     { label: 'Manufacturers', key: 'manufacturers', link: '/manufacturers' },
     { label: 'Inventory',     key: 'inventory',     link: '/inventory' },
     { label: 'About',         key: 'about',         link: '/about' },
+    { label: 'Assistant',         key: 'assistant',         link: '/assistant' },
   ];
 
   ngOnInit(): void {

@@ -1,6 +1,13 @@
+// export const environment = {
+//   production: false,
+//   apiBaseUrl: 'https://zoieng-dev-api.zoieng.com',
+//   wsUrl: 'wss://zoieng-dev-api.zoieng.com/ws',
+//   appName: 'Zoieng Global',
+// };
+
 export const environment = {
   production: false,
-  apiBaseUrl: 'https://zoieng-dev-api.zoieng.com',
-  wsUrl: 'wss://zoieng-dev-api.zoieng.com/ws',
+  apiBaseUrl: 'http://127.0.0.1:8000',
+  // wsUrl: 'wss://zoieng-dev-api.zoieng.com/ws',
   appName: 'Zoieng Global',
 };

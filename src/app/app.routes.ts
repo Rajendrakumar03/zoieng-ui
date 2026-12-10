@@ -83,6 +83,11 @@ export const routes: Routes = [
     title: 'Create Account | Zoieng Global',
   },
   {
+  path: 'assistant',
+  loadComponent: () =>
+    import('./rag/rag-chat.component').then((m) => m.RagChatComponent),
+  },
+  {
     path: '**',
     redirectTo: '',
   },
